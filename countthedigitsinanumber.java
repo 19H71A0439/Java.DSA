@@ -1,4 +1,4 @@
-package basic;
+package basicccc;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;
